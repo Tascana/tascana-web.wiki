@@ -2,7 +2,7 @@
 - PAYMENT/PLANS/SUPPORT/LANDING PAGE
 
 ### MVP WILL INCLUDE:
-- Login button (Through Google) to be able to work with the service cross platform
+- Login button (Through Google/Facebook) to be able to work with the service cross platform
 - CRUDE TASKS
 - STYLE FOR COMPLITED/INCOMPLETED
 - Yearly goals (big ones) - e.g. H1
