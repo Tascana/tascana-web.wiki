@@ -16,4 +16,7 @@ I believe that it is beneficial to be able to see a list of all months targets a
 - Execution - ticking off daily tasks
 - Monitoring - tracking how far you are in your progress. Feel good :)
 
+### APPROACH
+- Have first a working usable version, and then continue optimise UI/UX, rather then the other way around.
+
 
