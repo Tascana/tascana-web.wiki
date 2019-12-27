@@ -18,5 +18,6 @@ I believe that it is beneficial to be able to see a list of all months targets a
 
 ### APPROACH
 - Have first a working usable version, and then continue optimise UI/UX, rather then the other way around.
+- To decide which tools/services to use for what (e.g. Heroku, Github, CodeClimate, Invision etc.)
 
 
