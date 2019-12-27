@@ -3,6 +3,8 @@
 
 ### MVP WILL INCLUDE:
 - Login button (Through Google) to be able to work with the service cross platform
+- CRUDE TASKS
+- STYLE FOR COMPLITED/INCOMPLETED
 - Yearly goals (big ones) - e.g. H1
 - Monthly targets (mid ones) - e.g. H3
 - Daily tasks (regular) - e.g. p / li
