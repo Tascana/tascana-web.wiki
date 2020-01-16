@@ -22,6 +22,8 @@ I believe that it is beneficial to be able to see a list of all months targets a
 - Have first a working usable version, and then continue optimise UI/UX, rather then the other way around.
 - To decide which tools/services to use for what (e.g. Github, Invision, Telegram).
 
-GitHub Pages (to confirm with Danil).
-
+### IDEAS:
+* [ ] Get feedback from other designers (e.g. MSQRD, Tilda.cc, Revolut) 
+* [ ] Get feedback from product people (e.g. Rocketslides, Booking, Stanford, Facebook, Google)
+* [ ] Consider invitation-only way to join the platform. Each person has up to 3 invites. This could allow to get the first group of highly motivated users, who love the product.
 
